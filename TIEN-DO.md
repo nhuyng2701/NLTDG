@@ -24,4 +24,4 @@
 - [x] Service worker: đã kiểm tra trong Edge thật (37 tệp được cache, gồm slide)
 - [x] Launcher + bộ cài: cài im lặng/cài đè (giữ dữ liệu, xóa tệp thừa), lối tắt Desktop + Start Menu tên tiếng Việt, đăng ký gỡ cài đặt, một phiên bản duy nhất, tự thoát khi đóng cửa sổ
 - [x] Đổi tên hiển thị "Nguyên lý TĐG" → "Nguyên lý thẩm định giá"; font hệ thống (Segoe UI / San Francisco), icon nét SVG thay emoji
-- [ ] Phát hành v1.0: GitHub (nhuyng2701/NLTDG), Pages, Release kèm bộ cài
+- [x] Phát hành v1.0 (13/12/2026): mã nguồn https://github.com/nhuyng2701/NLTDG · web https://nhuyng2701.github.io/NLTDG/app/ · bộ cài https://github.com/nhuyng2701/NLTDG/releases/tag/v1.0 (chỉ giữ release mới nhất)
