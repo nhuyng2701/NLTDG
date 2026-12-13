@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nguyên lý Thẩm định giá – Ôn tập</title>
+<meta name="description" content="Ứng dụng ôn tập môn Nguyên lý Thẩm định giá: lý thuyết theo chương, trắc nghiệm, bài tập tính toán, đọc slide PDF offline, hỏi AI.">
+<meta name="theme-color" content="#0f1f3d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="NLTĐG">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="css/app.css">
+<script>try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><img src="icons/icon-192.png" alt=""><div><b>Nguyên lý thẩm định giá</b><small>Ôn tập &amp; luyện thi</small></div></div>
+    <nav class="nav" id="nav"></nav>
+    <div class="grow"></div>
+    <div class="credit">© @nhuyng2701</div>
+  </aside>
+  <div class="main">
+    <header class="topbar"><b id="topTitle">Nguyên lý thẩm định giá</b><button id="themeBtn2" aria-label="Đổi giao diện sáng/tối">◐</button></header>
+    <main class="content" id="view" tabindex="-1"></main>
+    <footer class="footer">Nguyên lý Thẩm định giá – Ứng dụng ôn tập · Phát triển bởi <b>@nhuyng2701</b> · <span id="verLbl"></span></footer>
+  </div>
+</div>
+<nav class="tabbar" id="tabbar"></nav>
+
+<script src="vendor/katex/katex.min.js"></script>
+<script src="vendor/katex/auto-render.min.js"></script>
+<script src="data/theory-ch1.js"></script>
+<script src="data/theory-ch2.js"></script>
+<script src="data/theory-ch3.js"></script>
+<script src="data/theory-ch4.js"></script>
+<script src="data/theory-ch5.js"></script>
+<script src="data/theory-ch6.js"></script>
+<script src="data/theory-ch7.js"></script>
+<script src="data/theory-ch8.js"></script>
+<script src="data/questions-dethi.js"></script>
+<script src="data/questions-lythuyet.js"></script>
+<script src="data/questions-tinhtoan.js"></script>
+<script src="js/md.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/pdfview.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+# Sản phẩm build (bộ cài đưa lên GitHub Releases, không commit)
+build/
+*.exe
+*.zip
+# Tệp tạm
+app/_*
+*.log
+Thumbs.db
+desktop.ini

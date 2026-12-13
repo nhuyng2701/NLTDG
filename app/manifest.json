@@ -1,0 +1,17 @@
+{
+  "name": "Nguyên lý Thẩm định giá – Ôn tập",
+  "short_name": "NLTĐG",
+  "description": "Ôn tập môn Nguyên lý Thẩm định giá: lý thuyết, trắc nghiệm, bài tập, slide offline và trợ lý AI.",
+  "lang": "vi",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f1f3d",
+  "theme_color": "#0f1f3d",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

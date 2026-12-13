@@ -1,0 +1,37 @@
+BÀI TẬP CTC TỪ CHI PHÍ
+(Nguồn: Bai tap CTC Chi phi .docx - Khóa Nguyên lý Thẩm định giá, UEH LMS)
+
+Công ty TNHH Nước uống ABC tại TP. Hồ Chí Minh đang có nhu cầu thẩm định giá toàn bộ dây chuyền sản xuất nước uống đóng chai với mục đích xác định giá trị tài sản để quản trị. Dây chuyền được đầu tư và đưa vào sử dụng từ tháng 01/2020, nhập khẩu từ Trung Quốc, công suất thiết kế 6.000 chai/giờ. Tại thời điểm thẩm định giá 11/2026, dây chuyền vẫn hoạt động bình thường.
+
+Đơn vị: triệu đồng.
+
+STT | Bộ phận dây chuyền                                   | Chi phí
+----+------------------------------------------------------+--------
+1   | Hệ thống xử lý nước RO, lọc và khử khuẩn             | 850
+2   | Vận chuyển thiết bị đến nhà máy                      | 100
+3   | Lắp đặt, hiệu chỉnh và chạy thử                      | 150
+4   | Máy thổi chai PET tự động                            | 1.200
+5   | Máy chiết rót và đóng nắp tự động                    | 1.500
+6   | Máy dán nhãn chai                                    | 450
+7   | Máy đóng màng co, đóng gói                           | 550
+8   | Hệ thống băng tải và vận chuyển                      | 350
+9   | Hệ thống điều khiển PLC và điện tự động              | 300
+10  | Chi phí thiết kế, quản lý dự án và giám sát lắp đặt  | 50
+
+Vào tháng 05/2024, dây chuyền bị hư hỏng nghiêm trọng, sửa chữa và đã thay thế một số linh kiện.
+
+Tuổi đời kinh tế: 15 năm.
+
+Dây chuyền công nghệ cũ, công suất thực tế chỉ còn sản xuất 5.000 chai/giờ, thấp hơn công suất thiết kế. Giả định khảo sát cho thấy chi phí tăng thêm do hạn chế công nghệ làm tiêu hao điện năng nhiều hơn so với dây chuyền mới là 100 triệu đồng/năm.
+
+Do cạnh tranh trên thị trường, nhu cầu nước uống đóng chai giảm, làm giảm hiệu quả khai thác tài sản. Giả định phân tích thị trường cho thấy tổn thất thu nhập ròng do suy giảm nhu cầu là 80 triệu đồng/năm.
+
+Lợi nhuận nhà đầu tư: 10% chi phí đầu tư.
+
+Tỷ suất chiết khấu 12%.
+
+Yêu cầu:
+1. Xác định tài sản cần thẩm định giá, mục đích thẩm định giá và phương pháp thẩm định giá. Giải thích.
+2. Xác định tổng chi phí.
+3. Xác định tổng hao mòn.
+4. Ước tính giá trị của tài sản cần thẩm định giá.
