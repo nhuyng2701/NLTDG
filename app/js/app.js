@@ -1,6 +1,6 @@
 // Ứng dụng ôn tập Nguyên lý Thẩm định giá – điều hướng và các màn hình
 (function () {
-  const APP_VERSION = '1.1.0';
+  const APP_VERSION = '1.1.1';
   const $ = (s, el = document) => el.querySelector(s);
   const esc = MD.esc;
   const view = $('#view');

@@ -1,5 +1,5 @@
 // Service worker: lưu toàn bộ ứng dụng và tài liệu để dùng offline. Đổi VERSION khi phát hành bản mới.
-const VERSION = '1.1.0';
+const VERSION = '1.1.1';
 const CACHE = 'nltdg-' + VERSION;
 const CORE = [
   './', 'index.html', 'manifest.json', 'css/app.css',
