@@ -8,6 +8,14 @@ $out = Join-Path $root 'build'
 New-Item -ItemType Directory -Force $out | Out-Null
 
 Write-Host "Version $ver"
+# Sync version into C# sources (AssemblyVersion + installer DisplayVersion)
+$utf8 = New-Object System.Text.UTF8Encoding $false
+foreach ($cs in @("$root\launcher\Launcher.cs", "$root\installer\Setup.cs")) {
+  $t = [IO.File]::ReadAllText($cs, $utf8)
+  $t = $t -replace 'Version\("[0-9.]+"\)', ('Version("' + $ver + '.0")')
+  $t = $t -replace 'const string Version = "[0-9.]+";', ('const string Version = "' + $ver + '";')
+  [IO.File]::WriteAllText($cs, $t, $utf8)
+}
 & $csc -nologo -target:winexe -codepage:65001 -optimize "-out:$out\NLTDG.exe" "-win32icon:$root\launcher\app.ico" `
   -r:System.Windows.Forms.dll -r:System.Drawing.dll -r:Microsoft.VisualBasic.dll -r:System.Management.dll "$root\launcher\Launcher.cs"
 if ($LASTEXITCODE) { throw 'Launcher build failed' }

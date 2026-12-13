@@ -8,7 +8,8 @@
 ## Nội dung
 - Lý thuyết 7 bài giảng và Tiêu chuẩn IVS 2025, chia theo chương, công thức hiển thị rõ ràng; tìm kiếm toàn văn.
 - Hơn 340 câu trắc nghiệm (đề thi chuẩn mực, đề thi thử, câu hỏi biên soạn theo Luật Giá 2023 và các Thông tư 30, 31, 32, 34/2024/TT-BTC); chấm ngay, có đáp án và giải thích.
-- Bài tập tính toán: bài tình huống có lời giải và 15 dạng bài sinh số liệu ngẫu nhiên (vốn hóa, DCF, WACC, hao mòn, so sánh…); có thể viết lời giải tự luận để AI chấm.
+- Bài tập tính toán: 21 bài tình huống có lời giải (gồm các bộ bài tập PP so sánh, chi phí, thu nhập) và 15 dạng bài sinh số liệu ngẫu nhiên (vốn hóa, DCF, WACC, hao mòn, so sánh…); có thể viết lời giải tự luận để AI chấm.
+- Đề cương ôn tập tổng hợp toàn môn, tải về bản PDF để in.
 - Đọc slide bài giảng và IVS 2025 ngay trong ứng dụng, cả khi không có mạng.
 - Tải lên tài liệu cá nhân (PDF, ảnh chụp lời giải viết tay).
 - Trợ lý AI: Gemini, OpenAI, Claude, Groq, Grok. API key chỉ lưu trên thiết bị của bạn.

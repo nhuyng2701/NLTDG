@@ -1,6 +1,6 @@
 // Ứng dụng ôn tập Nguyên lý Thẩm định giá – điều hướng và các màn hình
 (function () {
-  const APP_VERSION = '1.0.0';
+  const APP_VERSION = '1.1.0';
   const $ = (s, el = document) => el.querySelector(s);
   const esc = MD.esc;
   const view = $('#view');
@@ -22,6 +22,7 @@
     folder: svg('<path d="M3 6.5A2.5 2.5 0 0 1 5.5 4H10l2 2.5h6.5A2.5 2.5 0 0 1 21 9v8.5a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5z"/>'),
     gear: svg('<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>'),
     info: svg('<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/>'),
+    outline: svg('<path d="M14 2.5H6.5A2.5 2.5 0 0 0 4 5v14a2.5 2.5 0 0 0 2.5 2.5h11A2.5 2.5 0 0 0 20 19V8.5z"/><path d="M14 2.5v6h6M8 13h8M8 17h5"/>'),
     theme: svg('<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>'),
   };
   const ROUTES = [
@@ -29,6 +30,7 @@
     { path: 'ly-thuyet', ico: ICON.book, label: 'Lý thuyết', short: 'Lý thuyết', render: theory },
     { path: 'trac-nghiem', ico: ICON.check, label: 'Trắc nghiệm', short: 'Trắc nghiệm', render: quiz },
     { path: 'bai-tap', ico: ICON.calc, label: 'Bài tập tính toán', short: 'Bài tập', render: exercises },
+    { path: 'de-cuong', ico: ICON.outline, label: 'Đề cương', short: 'Đề cương', render: outline },
     { path: 'tai-lieu', ico: ICON.folder, label: 'Tài liệu & slide', short: 'Tài liệu', render: docs },
     { path: 'cai-dat', ico: ICON.gear, label: 'Cài đặt', short: 'Cài đặt', render: settings },
     { path: 'gioi-thieu', ico: ICON.info, label: 'Giới thiệu', short: 'Giới thiệu', render: about, hideTab: true },
@@ -304,11 +306,24 @@
     return make();
   }
 
+  // ---------- Đề cương ----------
+  const DC_PDF = 'docs/De cuong on tap NLTDG.pdf';
+  function outline() {
+    view.innerHTML = '<div class="row" style="justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px"><h2 style="margin:0">Đề cương ôn tập</h2><div class="row" style="gap:8px"><a class="btn" href="' + encodeURI(DC_PDF) + '" download="De cuong on tap - Nguyen ly tham dinh gia.pdf">Tải PDF để in</a><button class="btn ghost" id="dcView">Xem PDF</button></div></div><div class="dc-wrap"><article class="dc">' + window.DECUONG + '</article></div>';
+    $('#dcView').onclick = () => Viewer.open(DC_PDF, 'Đề cương ôn tập');
+    MD.typeset(view);
+  }
+
   // ---------- Tài liệu ----------
   const BUILTIN = [
     ...CH.filter(c => c.id !== 'ch8').map(c => ({ name: 'Bài ' + c.no + ' – ' + c.title, url: c.pdf, kind: 'Slide bài giảng' })),
     { name: 'Tiêu chuẩn Thẩm định giá Quốc tế IVS 2025', url: 'docs/Tieu chuan IVS 2025.pdf', kind: 'Chuẩn mực' },
+    { name: 'Đề cương ôn tập (bản in)', url: 'docs/De cuong on tap NLTDG.pdf', kind: 'Đề cương' },
+    { name: 'Ghi chú bài giảng (tổng hợp Bài 1–6)', url: 'docs/Ghi chu bai giang.pdf', kind: 'Ghi chú' },
     { name: 'Bài tập Cách tiếp cận từ chi phí (đề bài)', url: 'docs/Bai tap CTC tu chi phi.txt', kind: 'Bài tập' },
+    { name: 'Bài tập Phương pháp so sánh', url: 'docs/Bai tap PP so sanh.pdf', kind: 'Bài tập – lời giải trong mục Bài tập tính toán' },
+    { name: 'Bài tập Cách tiếp cận chi phí', url: 'docs/Bai tap Cach tiep can chi phi.pdf', kind: 'Bài tập – lời giải trong mục Bài tập tính toán' },
+    { name: 'Bài tập Tiếp cận thị trường – chi phí – thu nhập', url: 'docs/Bai tap Tiep can thi truong - chi phi - thu nhap.pdf', kind: 'Bài tập – lời giải trong mục Bài tập tính toán' },
   ];
   async function docs() {
     const desk = await Files.isDesktop();
