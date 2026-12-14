@@ -27,3 +27,4 @@
 - [x] Phát hành v1.0 (13/12/2026): mã nguồn https://github.com/nhuyng2701/NLTDG · web https://nhuyng2701.github.io/NLTDG/app/ · bộ cài https://github.com/nhuyng2701/NLTDG/releases/tag/v1.0 (chỉ giữ release mới nhất)
 - [x] v1.1 (13/12/2026): thêm 14 bài tình huống từ 3 bộ bài tập mới (PP so sánh; Cách tiếp cận chi phí; Tiếp cận thị trường – chi phí – thu nhập), lời giải tự tính lại (sửa một số chỗ sai trong file Excel tham khảo); thêm tab Đề cương + PDF để in; thêm Ghi chú bài giảng và 3 PDF bài tập vào Tài liệu
 - [x] v1.1.1: ghép toàn bộ Note.docx (ghi chú bài giảng) vào Đề cương, mục VI; PDF đề cương in lại (22 trang)
+- [x] v1.1.2: thêm phần 'Trong đó' giải thích ký hiệu cho mọi công thức (Bài 5, 6, 7 và đề cương); đề cương đổi sang kiểu văn bản tối giản theo mẫu người dùng gửi

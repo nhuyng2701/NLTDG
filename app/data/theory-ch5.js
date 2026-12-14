@@ -15,7 +15,7 @@ THEORY.push({
 <li><b>Tổng giá trị điều chỉnh thuần</b>: tổng mức điều chỉnh <b>có tính đến dấu</b> âm (giảm) và dương (tăng) – không xét giá trị tuyệt đối.</li>
 <li><b>Tổng giá trị điều chỉnh gộp</b>: tổng mức điều chỉnh tính theo <b>giá trị tuyệt đối</b>.</li>
 </ul>
-<div class="f">$$\\text{Điều chỉnh thuần} = \\sum_i \\Delta_i \\qquad \\text{Điều chỉnh gộp} = \\sum_i |\\Delta_i|$$</div>` },
+<div class="f">$$\\text{Điều chỉnh thuần} = \\sum_i \\Delta_i \\qquad \\text{Điều chỉnh gộp} = \\sum_i |\\Delta_i|$$</div><div class="legend"><b>Trong đó:</b><ul><li>$\\Delta_i$: mức điều chỉnh (bằng tiền) của yếu tố so sánh thứ $i$; mang dấu <b>+</b> khi TSSS kém hơn tài sản thẩm định giá, dấu <b>−</b> khi TSSS tốt hơn</li><li>$\\sum_i \\Delta_i$ (thuần): cộng các mức điều chỉnh <b>có giữ dấu</b> → cho biết giá TSSS tăng hay giảm bao nhiêu sau điều chỉnh</li><li>$\\sum_i |\\Delta_i|$ (gộp): cộng <b>giá trị tuyệt đối</b> các mức điều chỉnh → đo mức độ khác biệt; TSSS có tổng gộp nhỏ nhất được ưu tiên khi thống nhất mức giá</li></ul></div>` },
     { h: '3. Phương pháp so sánh – điều kiện áp dụng', html: `
 <p>Phương pháp so sánh xác định giá trị dựa trên cơ sở <b>đối chiếu, phân tích và đánh giá các yếu tố so sánh</b> của các TSSS với tài sản thẩm định giá, từ đó <b>điều chỉnh mức giá của các TSSS</b> làm cơ sở ước tính giá trị.</p>
 <p>Áp dụng cho tài sản có <b>hoạt động chuyển nhượng hoặc chào mua/chào bán công khai</b> trên thị trường: thu thập được <b>ít nhất 03 TSSS</b> từ các tổ chức, cá nhân khác nhau, gần thời điểm và địa điểm thẩm định giá.</p>
@@ -62,6 +62,8 @@ THEORY.push({
 <li><b>Theo số tiền tuyệt đối</b>: khi chênh lệch tính được thành một khoản tiền cụ thể (ví dụ chi phí xây thêm 1 tầng, diện tích chênh lệch × đơn giá).</li>
 <li><b>Theo tỷ lệ %</b>: khi chỉ ước lượng được mức tương đối (vị trí, hướng, môi trường…).</li>
 </ul>
+<h4>Công thức điều chỉnh</h4>
+<div class="f">$$\\text{Tỷ lệ điều chỉnh} = \\dfrac{a_{TĐ}}{a_{SS}} - 1 \\qquad \\Delta = P_{SS} \\times \\text{Tỷ lệ điều chỉnh} \\qquad P_{cd} = P_{SS} + \\sum_i \\Delta_i$$</div><div class="legend"><b>Trong đó:</b><ul><li>$a_{TĐ}$, $a_{SS}$: tỷ lệ (mức giá tương quan) của tài sản thẩm định giá và của TSSS theo yếu tố đang xét, lấy một mốc làm 100%. Ví dụ "TSSS tốt hơn 5%": $a_{TĐ} = 100\\%$, $a_{SS} = 105\\%$ → tỷ lệ điều chỉnh $= -4{,}76\\%$; "TSĐG kém TSSS 5%": $a_{TĐ} = 95\\%$, $a_{SS} = 100\\%$ → $-5\\%$</li><li>$P_{SS}$: giá (đơn giá) của TSSS sau các điều chỉnh tuyệt đối (điều kiện thanh toán, pháp lý)</li><li>$\\Delta$, $\\Delta_i$: mức điều chỉnh bằng tiền của từng yếu tố</li><li>$P_{cd}$: mức giá chỉ dẫn của TSSS</li></ul></div>
 <h4>Thứ tự điều chỉnh</h4>
 <ol>
 <li>Nhóm <b>pháp lý và tình trạng giao dịch</b> trước → nhóm <b>kinh tế – kỹ thuật</b> sau (giá sau nhóm 1 dùng để điều chỉnh nhóm 2).</li>
@@ -72,7 +74,7 @@ THEORY.push({
 <li>Chênh lệch giữa <b>mức giá của TSSS (dòng A)</b> với <b>mức giá chỉ dẫn (dòng D)</b> của tài sản đó không quá cao và phù hợp chứng cứ thị trường.</li>
 <li>Chênh lệch giữa <b>mỗi mức giá chỉ dẫn</b> với <b>mức giá trung bình của các mức giá chỉ dẫn không quá 15%</b>.</li>
 </ul>
-<div class="f">$$\\left|\\dfrac{P_{cd,i} - \\bar P_{cd}}{\\bar P_{cd}}\\right| \\le 15\\%$$</div>` },
+<div class="f">$$\\left|\\dfrac{P_{cd,i} - \\bar P_{cd}}{\\bar P_{cd}}\\right| \\le 15\\%$$</div><div class="legend"><b>Trong đó:</b><ul><li>$P_{cd,i}$: mức giá chỉ dẫn của TSSS thứ $i$ (giá TSSS sau khi đã điều chỉnh hết các yếu tố)</li><li>$\\bar P_{cd}$: bình quân cộng các mức giá chỉ dẫn, $\\bar P_{cd} = \\dfrac{1}{k}\\sum_{i=1}^{k} P_{cd,i}$ với $k$ là số TSSS</li><li>Nếu một mức giá chỉ dẫn lệch quá 15% so với bình quân thì phải xem lại TSSS đó (loại bỏ hoặc giải thích)</li></ul></div>` },
     { h: 'd) Bảng điều chỉnh & mức giá chỉ dẫn', html: `
 <table>
 <tr><th>TT</th><th>Nội dung</th><th>Ý nghĩa</th></tr>

@@ -1,35 +1,39 @@
-/* Đề cương ôn tập – dùng cho tab trong app và bản in */
-.dc { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.55; }
-.dc-head { text-align: center; border-bottom: 2px solid #1f3a68; padding-bottom: 12px; margin-bottom: 18px; }
-.dc-kicker { margin: 0; font-size: .85em; letter-spacing: .06em; text-transform: uppercase; color: #5a6b85; }
-.dc h1 { font-size: 1.55em; line-height: 1.3; margin: 8px 0; color: #1f3a68; }
-.dc-sub { margin: 0 auto; max-width: 46em; font-size: .9em; color: #4a5568; }
-.dc h2 { font-size: 1.15em; color: #1f3a68; margin: 22px 0 8px; padding-bottom: 4px; border-bottom: 1px solid #d5dbe5; }
-.dc h3 { font-size: 1.02em; margin: 16px 0 6px; }
-.dc ul, .dc ol { margin: 4px 0 8px; padding-left: 1.4em; }
-.dc li { margin: 2px 0; }
-.dc table { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: .95em; }
-.dc th, .dc td { border: 1px solid #cfd6e1; padding: 5px 8px; text-align: left; vertical-align: top; }
-.dc th { background: #eef2f8; font-weight: 700; }
-.dc .dc-info th { width: 26%; }
-.dc-focus { margin: 6px 0 4px; padding: 6px 10px; border-left: 3px solid #c9a227; background: #fbf7ea; font-size: .95em; }
-.dc-formula { overflow-x: auto; margin: 6px 0; }
-.dc-formula .katex-display { margin: .4em 0; }
-@media print {
-  .dc h2, .dc h3 { break-after: avoid; }
-  .dc table, .dc-focus, .dc-formula, .dc li { break-inside: avoid; }
-}
-/* Trong app (theo theme) */
-#view .dc-wrap { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px 24px; color: var(--text); }
-[data-theme="dark"] #view .dc, [data-theme="dark"] #view .dc h1, [data-theme="dark"] #view .dc h2 { color: var(--text); }
-[data-theme="dark"] #view .dc th { background: rgba(255,255,255,.06); }
-[data-theme="dark"] #view .dc th, [data-theme="dark"] #view .dc td { border-color: var(--border); }
-[data-theme="dark"] #view .dc-focus { background: rgba(201,162,39,.10); }
-[data-theme="dark"] #view .dc-sub, [data-theme="dark"] #view .dc-kicker { color: var(--muted); }
-@media (max-width: 600px) { #view .dc-wrap { padding: 16px 14px; } .dc table { font-size: .88em; } }
-.dc h4 { font-size: .98em; margin: 12px 0 4px; color: #1f3a68; }
-.dc ul ul { margin: 2px 0 4px; list-style: circle; }
+/* Đề cương ôn tập – kiểu văn bản tối giản, đơn sắc (dùng cho tab trong app và bản in) */
+.dc { --dc-text: #1a1a1a; --dc-muted: #6b6b6b; --dc-line: #d9d9d9; --dc-chip: #f1f1f1;
+  color: var(--dc-text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; }
+.dc h1, .dc h2, .dc h3, .dc h4 { font-family: Cambria, "Noto Serif", Georgia, "Times New Roman", serif; font-weight: 400; color: var(--dc-text); letter-spacing: -.005em; }
+.dc h1 { font-size: 2em; line-height: 1.25; margin: 0 0 10px; }
+.dc h2 { font-size: 1.45em; margin: 30px 0 8px; }
+.dc h3 { font-size: 1.18em; margin: 20px 0 6px; }
+.dc h4 { font-size: 1.05em; margin: 14px 0 4px; }
+.dc-meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 0 0 14px; font-size: .85em; color: var(--dc-muted); }
+.dc-meta span { background: var(--dc-chip); border-radius: 4px; padding: 1px 8px; }
+.dc p { margin: 6px 0; }
+.dc ul, .dc ol { margin: 4px 0 8px; padding-left: 1.5em; }
+.dc li { margin: 3px 0; }
+.dc ul ul, .dc ol ul { margin: 2px 0 4px; list-style: circle; }
 .dc ul ul ul { list-style: square; }
-.dc-notes p { margin: 4px 0; }
-[data-theme="dark"] #view .dc h4 { color: var(--text); }
-@media print { .dc-notes { break-before: page; } .dc h4 { break-after: avoid; } }
+.dc b, .dc strong { font-weight: 600; }
+.dc table { width: 100%; border-collapse: collapse; margin: 8px 0 12px; font-size: .95em; }
+.dc th, .dc td { border-bottom: 1px solid var(--dc-line); padding: 6px 10px 6px 0; text-align: left; vertical-align: top; }
+.dc th { font-weight: 600; border-bottom-color: var(--dc-text); }
+.dc .dc-info th { width: 24%; border-bottom-color: var(--dc-line); }
+.dc-focus { margin: 6px 0; }
+.dc-formula { overflow-x: auto; margin: 6px 0 2px; }
+.dc-formula .katex-display { margin: .35em 0; }
+.dc .legend { font-size: .93em; margin: 0 0 10px; color: var(--dc-text); border: 0; background: none; padding: 0; border-radius: 0; }
+.dc .legend > b { font-weight: 600; }
+.dc .legend ul { margin: 2px 0 0; padding-left: 1.5em; }
+.dc .legend li { margin: 1px 0; }
+.dc-notes .dc-lead { color: var(--dc-muted); }
+@media print {
+  .dc h2, .dc h3, .dc h4 { break-after: avoid; }
+  .dc table, .dc-formula, .dc .legend, .dc li { break-inside: avoid; }
+  .dc-formula { break-after: avoid; }
+  .dc-notes { break-before: page; }
+}
+/* Trong app: khung trang giấy, theo sáng/tối */
+#view .dc-wrap { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 32px 40px; }
+[data-theme="dark"] #view .dc-wrap { background: var(--surface); }
+[data-theme="dark"] #view .dc { --dc-text: var(--text); --dc-muted: var(--muted); --dc-line: var(--border); --dc-chip: var(--surface-2); }
+@media (max-width: 600px) { #view .dc-wrap { padding: 18px 16px; } .dc h1 { font-size: 1.6em; } .dc table { font-size: .88em; } }

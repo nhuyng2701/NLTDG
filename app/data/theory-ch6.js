@@ -23,7 +23,7 @@ THEORY.push({
 <tr><td><b>Tuổi đời hiệu quả</b></td><td>Số năm thể hiện <b>thực trạng</b> của tài sản tại thời điểm thẩm định giá; phụ thuộc tình trạng duy trì, bảo dưỡng.</td></tr>
 <tr><td><b>Tuổi đời vật lý</b></td><td>Số năm tài sản có thể sử dụng trước khi không còn khả năng sử dụng do hư hỏng vật lý (chưa tính lỗi thời chức năng, yếu tố bên ngoài).</td></tr>
 </table>
-<div class="f">$$\\text{Tuổi đời kinh tế} = \\text{Tuổi đời hiệu quả} + \\text{Tuổi đời kinh tế còn lại}$$</div>
+<div class="f">$$\\text{Tuổi đời kinh tế} = \\text{Tuổi đời hiệu quả} + \\text{Tuổi đời kinh tế còn lại}$$</div><div class="legend"><b>Trong đó:</b><ul><li><b>Tuổi đời kinh tế</b>: tổng số năm tài sản còn mang lại hiệu quả kinh tế, tính từ lúc mới 100%</li><li><b>Tuổi đời hiệu quả</b>: số năm "tương đương" phản ánh tình trạng thực tế (có thể khác tuổi đời thực tế nếu bảo dưỡng tốt hoặc kém)</li><li><b>Tuổi đời kinh tế còn lại</b>: số năm tài sản còn tiếp tục tạo ra giá trị kể từ thời điểm thẩm định giá</li></ul></div>
 <p><b>Hao mòn có thể khắc phục được</b> nếu: (a) chi phí khắc phục ≤ giá trị tăng thêm do khắc phục; hoặc (b) chi phí khắc phục &gt; giá trị tăng thêm nhưng việc khắc phục là cần thiết để duy trì giá trị các bộ phận khác.</p>
 <div class="tip">Bảo dưỡng tốt → tuổi đời hiệu quả &lt; tuổi đời thực tế. Bảo dưỡng kém → tuổi đời hiệu quả &gt; tuổi đời thực tế.</div>` },
     { h: '3. Thành phần và cách xác định chi phí', html: `
@@ -50,7 +50,7 @@ THEORY.push({
 <li><b>Bước 1</b>: Xác định tỷ lệ bình quân của <b>lợi nhuận trước thuế TNDN</b> trên tổng (giá vốn hàng bán + chi phí bán hàng + chi phí QLDN + chi phí tài chính) trong <b>tối thiểu 03 năm</b> gần nhất, của <b>ít nhất 03 doanh nghiệp</b> sản xuất kinh doanh tài sản giống hệt/thay thế (số liệu BCTC đã kiểm toán).</li>
 <li><b>Bước 2</b>: Lợi nhuận = tỷ lệ ở bước 1 × chi phí tái tạo/thay thế (<b>chưa</b> bao gồm lợi nhuận).</li>
 </ol>
-<div class="f">$$\\text{LN NSX/NĐT} = \\overline{\\left(\\dfrac{\\text{LNTT}}{\\text{GVHB} + \\text{CPBH} + \\text{CPQLDN} + \\text{CPTC}}\\right)} \\times \\text{Chi phí chưa có LN}$$</div>
+<div class="f">$$\\text{LN NSX/NĐT} = \\overline{\\left(\\dfrac{\\text{LNTT}}{\\text{GVHB} + \\text{CPBH} + \\text{CPQLDN} + \\text{CPTC}}\\right)} \\times \\text{Chi phí chưa có LN}$$</div><div class="legend"><b>Trong đó:</b><ul><li><b>LN NSX/NĐT</b>: lợi nhuận của nhà sản xuất / nhà đầu tư cộng vào chi phí tạo lập tài sản</li><li><b>LNTT</b>: lợi nhuận trước thuế; <b>GVHB</b>: giá vốn hàng bán; <b>CPBH</b>: chi phí bán hàng; <b>CPQLDN</b>: chi phí quản lý doanh nghiệp; <b>CPTC</b>: chi phí tài chính (lấy từ báo cáo tài chính của các doanh nghiệp cùng ngành)</li><li>Dấu gạch ngang trên: lấy <b>bình quân</b> tỷ suất này của các doanh nghiệp/năm khảo sát</li><li><b>Chi phí chưa có LN</b>: tổng chi phí trực tiếp + gián tiếp để tạo ra tài sản, chưa cộng lợi nhuận</li></ul></div>
 <p>Không xác định được → dùng định mức do cơ quan nhà nước ban hành (nếu có).</p>` },
     { h: '4. Cách xác định giá trị hao mòn', html: `
 <p>Ba kỹ thuật: <b>kỹ thuật so sánh</b>, <b>kỹ thuật tuổi đời</b>, <b>kỹ thuật tổng cộng</b>.</p>
@@ -64,21 +64,21 @@ THEORY.push({
 <li>Tổng hao mòn = Chi phí thay thế (tái tạo) × tỷ lệ hao mòn.</li>
 </ol>
 <h4>b) Kỹ thuật tuổi đời</h4>
-<div class="f">$$\\text{Tỷ lệ hao mòn} = \\dfrac{\\text{Tuổi đời hiệu quả}}{\\text{Tuổi đời kinh tế}} \\times 100\\%$$</div>
+<div class="f">$$\\text{Tỷ lệ hao mòn} = \\dfrac{\\text{Tuổi đời hiệu quả}}{\\text{Tuổi đời kinh tế}} \\times 100\\%$$</div><div class="legend"><b>Trong đó:</b><ul><li><b>Tỷ lệ hao mòn</b>: phần trăm giá trị đã mất do hao mòn; giá trị còn lại = chi phí mới × (1 − tỷ lệ hao mòn)</li><li><b>Tuổi đời hiệu quả</b>, <b>tuổi đời kinh tế</b>: như định nghĩa ở trên (đơn vị: năm)</li></ul></div>
 <p>Tổng giá trị hao mòn = Chi phí thay thế (tái tạo) × Tỷ lệ hao mòn.</p>
 <h4>c) Kỹ thuật tổng cộng</h4>
 <p>Tổng giá trị hao mòn (hao mòn lũy kế) = hao mòn <b>vật lý</b> + hao mòn <b>chức năng</b> + hao mòn <b>ngoại biên</b>.</p>
-<div class="f">$$\\text{Tổng hao mòn} = HM_{\\text{vật lý}} + HM_{\\text{chức năng}} + HM_{\\text{ngoại biên}}$$</div>` },
+<div class="f">$$\\text{Tổng hao mòn} = HM_{\\text{vật lý}} + HM_{\\text{chức năng}} + HM_{\\text{ngoại biên}}$$</div><div class="legend"><b>Trong đó:</b><ul><li>$HM_{\\text{vật lý}}$: giảm giá trị do sử dụng, thời gian, thời tiết (hư hỏng vật chất)</li><li>$HM_{\\text{chức năng}}$: giảm giá trị do lỗi thời về thiết kế, công nghệ, công suất so với tài sản thay thế</li><li>$HM_{\\text{ngoại biên}}$: giảm giá trị do yếu tố bên ngoài tài sản (quy hoạch, môi trường, nhu cầu thị trường)</li></ul></div>` },
     { h: 'Hao mòn vật lý', html: `
 <p>Xác định theo một trong các cách:</p>
 <ol type="a">
 <li><b>Có thể khắc phục</b>: = chi phí khắc phục, sửa chữa (mua bộ phận mới, tháo dỡ bộ phận cũ…) − thu nhập thanh lý bộ phận cũ.</li>
 <li>Theo <b>giá trị sử dụng</b>:
-<div class="f">$$\\text{Tỷ lệ HM vật lý} = \\dfrac{\\text{Mức độ đã sử dụng}}{\\text{Mức độ sử dụng thiết kế}} \\times 100\\%$$</div></li>
+<div class="f">$$\\text{Tỷ lệ HM vật lý} = \\dfrac{\\text{Mức độ đã sử dụng}}{\\text{Mức độ sử dụng thiết kế}} \\times 100\\%$$</div><div class="legend"><b>Trong đó:</b><ul><li><b>Mức độ đã sử dụng</b>: số giờ chạy, số km, số sản phẩm… tài sản đã thực hiện</li><li><b>Mức độ sử dụng thiết kế</b>: tổng số giờ / km / sản phẩm theo thiết kế của nhà sản xuất</li></ul></div></li>
 <li>Theo <b>tuổi đời hiệu quả và tuổi đời vật lý</b>:
-<div class="f">$$\\text{Tỷ lệ HM vật lý} = \\dfrac{\\text{Tuổi đời hiệu quả}}{\\text{Tuổi đời vật lý}} \\times 100\\%$$</div></li>
+<div class="f">$$\\text{Tỷ lệ HM vật lý} = \\dfrac{\\text{Tuổi đời hiệu quả}}{\\text{Tuổi đời vật lý}} \\times 100\\%$$</div><div class="legend"><b>Trong đó:</b><ul><li><b>Tuổi đời vật lý</b>: số năm tài sản có thể sử dụng được về mặt vật chất trước khi hư hỏng</li></ul></div></li>
 <li>Theo <b>mức độ hao mòn các kết cấu chính</b> (dựa ý kiến chuyên gia):
-<div class="f">$$H = \\dfrac{\\sum_{i=1}^{n} H_{i} \\times T_{i}}{\\sum_{i=1}^{n} T_{i}}$$</div>
+<div class="f">$$H = \\dfrac{\\sum_{i=1}^{n} H_{i} \\times T_{i}}{\\sum_{i=1}^{n} T_{i}}$$</div><div class="legend"><b>Trong đó:</b><ul><li>$H$: tỷ lệ hao mòn tổng hợp của cả công trình (%)</li><li>$H_i$: tỷ lệ hao mòn của kết cấu chính thứ $i$ (móng, tường, sàn, mái…), do thẩm định viên đánh giá (%)</li><li>$T_i$: tỷ trọng giá trị của kết cấu $i$ trong tổng giá trị công trình (%)</li><li>$n$: số kết cấu chính được đánh giá. Chất lượng còn lại $= 1 - H$</li></ul></div>
 <p>H: tỷ lệ hao mòn vật lý của tài sản (%); H<sub>i</sub>: hao mòn của kết cấu chính thứ i (%); T<sub>i</sub>: tỷ trọng của kết cấu chính i trong tổng giá trị; n: số kết cấu chính.</p></li>
 </ol>
 <p>Giá trị HM vật lý = Chi phí thay thế (tái tạo) × Tỷ lệ HM vật lý.</p>
@@ -89,7 +89,7 @@ H = (10×20 + 30×30 + 20×40 + 40×50)/100 = (200 + 900 + 800 + 2.000)/100 = <b
 <ul>
 <li><b>Có thể khắc phục</b>: = tổng chi phí khắc phục − thu nhập thanh lý bộ phận tháo dỡ (nếu có).</li>
 <li><b>Do chi phí vốn cao</b> (không khắc phục được): thay đổi thiết kế, nguyên liệu, công nghệ → tài sản thay thế có chi phí đầu tư thấp hơn. Xác định:
-<div class="f">$$HM_{\\text{vốn cao}} = \\text{Chi phí tái tạo} - \\text{Chi phí thay thế}\\quad(\\text{khi CP tái tạo} > \\text{CP thay thế})$$</div>
+<div class="f">$$HM_{\\text{vốn cao}} = \\text{Chi phí tái tạo} - \\text{Chi phí thay thế}\\quad(\\text{khi CP tái tạo} > \\text{CP thay thế})$$</div><div class="legend"><b>Trong đó:</b><ul><li><b>Chi phí tái tạo</b>: chi phí làm lại bản sao giống hệt tài sản; <b>Chi phí thay thế</b>: chi phí tạo tài sản cùng công dụng bằng công nghệ hiện tại</li><li>$HM_{\\text{vốn cao}}$: phần chi phí "thừa" do thiết kế/vật liệu lỗi thời</li></ul></div>
 <p class="note">Vì vậy ở <b>phương pháp chi phí thay thế</b>, tổng hao mòn <b>không bao gồm</b> phần hao mòn chức năng đã phản ánh trong chi phí thay thế.</p></li>
 <li><b>Do chi phí vận hành cao</b> (không khắc phục được): công nghệ, năng suất vượt trội → tài sản thay thế có chi phí vận hành thấp hơn. Các bước:
 <ol>
@@ -99,7 +99,7 @@ H = (10×20 + 30×30 + 20×40 + 40×50)/100 = (200 + 900 + 800 + 2.000)/100 = <b
 <li>Giảm trừ tác động thuế TNDN: × (1 − t);</li>
 <li>Hiện tại hóa về thời điểm thẩm định giá với tỷ suất chiết khấu phù hợp.</li>
 </ol>
-<div class="f">$$HM_{\\text{vận hành}} = \\Delta C \\times (1 - t) \\times \\dfrac{1 - (1+r)^{-n}}{r}$$</div></li>
+<div class="f">$$HM_{\\text{vận hành}} = \\Delta C \\times (1 - t) \\times \\dfrac{1 - (1+r)^{-n}}{r}$$</div><div class="legend"><b>Trong đó:</b><ul><li>$\\Delta C$: chênh lệch chi phí vận hành mỗi năm giữa tài sản thẩm định giá và tài sản thay thế (= sản lượng năm × chênh lệch chi phí / đơn vị)</li><li>$t$: thuế suất thuế TNDN; $(1 - t)$ là phần thiệt hại thực sau thuế</li><li>$r$: tỷ suất chiết khấu; $n$: tuổi đời kinh tế còn lại (năm)</li><li>$\\dfrac{1-(1+r)^{-n}}{r}$: hệ số hiện giá dòng tiền đều (PVA)</li></ul></div></li>
 <li>Cần lập luận chặt chẽ để <b>tránh tính trùng</b>.</li>
 </ul>` },
     { h: 'Hao mòn ngoại biên', html: `
@@ -109,7 +109,7 @@ H = (10×20 + 30×30 + 20×40 + 40×50)/100 = (200 + 900 + 800 + 2.000)/100 = <b
 <li>Ước tính qua: (a) <b>phân tích thông tin thị trường</b> (tài sản tương tự giao dịch thành công); (b) <b>vốn hóa trực tiếp thu nhập bị mất đi</b>; hoặc chiết trừ HM vật lý và chức năng ra khỏi tổng hao mòn.</li>
 <li>Thu nhập mất đi ổn định → vốn hóa với tỷ suất vốn hóa phù hợp; biến động → dòng tiền chiết khấu.</li>
 </ul>
-<div class="f">$$HM_{\\text{ngoại biên}} = \\dfrac{\\text{Thu nhập mất đi hằng năm}}{R}\\quad\\text{hoặc}\\quad \\sum_{t=1}^{n} \\dfrac{L_t}{(1+r)^t}$$</div>` },
+<div class="f">$$HM_{\\text{ngoại biên}} = \\dfrac{\\text{Thu nhập mất đi hằng năm}}{R}\\quad\\text{hoặc}\\quad \\sum_{t=1}^{n} \\dfrac{L_t}{(1+r)^t}$$</div><div class="legend"><b>Trong đó:</b><ul><li><b>Thu nhập mất đi hằng năm</b>: thu nhập ròng bị giảm do yếu tố bên ngoài (ổn định, kéo dài)</li><li>$R$: tỷ suất vốn hóa (dùng khi thu nhập mất đi ổn định, vô thời hạn)</li><li>$L_t$: thu nhập bị mất ở năm $t$ (dùng khi thu nhập mất đi biến động); $r$: tỷ suất chiết khấu; $n$: số năm còn chịu ảnh hưởng</li></ul></div>` },
     { h: '5. Trường hợp áp dụng', html: `
 <p>Cách tiếp cận từ chi phí thường được áp dụng khi:</p>
 <ol>
@@ -120,10 +120,10 @@ H = (10×20 + 30×30 + 20×40 + 40×50)/100 = (200 + 900 + 800 + 2.000)/100 = <b
 <p><b>Ưu điểm</b>: dùng khi thiếu dữ liệu thị trường; phù hợp tài sản chuyên dùng, mục đích bảo hiểm, đấu thầu. <b>Nhược điểm</b>: chi phí không đồng nghĩa với giá trị; ước tính hao mòn (đặc biệt chức năng, ngoại biên) mang tính chủ quan; cần nhiều dữ liệu kỹ thuật.</p>` },
     { h: '6–7. Phương pháp chi phí thay thế & chi phí tái tạo', html: `
 <h4>Phương pháp chi phí thay thế</h4>
-<div class="f">$$\\text{Giá trị ước tính} = \\text{Chi phí thay thế (gồm LN NSX/NĐT)} - \\text{Tổng hao mòn}^{*}$$</div>
+<div class="f">$$\\text{Giá trị ước tính} = \\text{Chi phí thay thế (gồm LN NSX/NĐT)} - \\text{Tổng hao mòn}^{*}$$</div><div class="legend"><b>Trong đó:</b><ul><li><b>Chi phí thay thế</b>: chi phí trực tiếp + gián tiếp + lợi nhuận nhà sản xuất/nhà đầu tư để tạo ra tài sản cùng công dụng</li><li><b>Tổng hao mòn</b>: hao mòn vật lý + chức năng + ngoại biên tại thời điểm thẩm định giá</li></ul></div>
 <p>(*) Tổng giá trị hao mòn <b>không bao gồm</b> phần hao mòn chức năng đã được phản ánh trong chi phí thay thế.</p>
 <h4>Phương pháp chi phí tái tạo</h4>
-<div class="f">$$\\text{Giá trị ước tính} = \\text{Chi phí tái tạo (gồm LN NSX/NĐT)} - \\text{Tổng hao mòn}$$</div>
+<div class="f">$$\\text{Giá trị ước tính} = \\text{Chi phí tái tạo (gồm LN NSX/NĐT)} - \\text{Tổng hao mòn}$$</div><div class="legend"><b>Trong đó:</b><ul><li><b>Chi phí tái tạo</b>: chi phí tạo ra bản sao giống hệt (cùng vật liệu, thiết kế), đã gồm lợi nhuận nhà sản xuất/nhà đầu tư</li></ul></div>
 <table>
 <tr><th></th><th>Chi phí tái tạo</th><th>Chi phí thay thế</th></tr>
 <tr><td>Tài sản được tạo ra</td><td>Giống hệt (bản sao)</td><td>Cùng chức năng, công nghệ mới hơn</td></tr>
@@ -132,7 +132,7 @@ H = (10×20 + 30×30 + 20×40 + 40×50)/100 = (200 + 900 + 800 + 2.000)/100 = <b
 </table>
 <h4>8. Phương pháp tổng cộng (phương pháp tài sản)</h4>
 <p>Xác định giá trị tài sản bằng cách <b>cộng các giá trị riêng lẻ của các bộ phận</b>; thường áp dụng cho doanh nghiệp hoặc tài sản mà giá trị phụ thuộc chủ yếu vào các bộ phận cấu thành.</p>
-<div class="f">$$\\text{Giá trị ước tính} = \\sum_{i=1}^{n} V_i$$</div>
+<div class="f">$$\\text{Giá trị ước tính} = \\sum_{i=1}^{n} V_i$$</div><div class="legend"><b>Trong đó:</b><ul><li>$V_i$: giá trị riêng lẻ của bộ phận / tài sản thành phần thứ $i$ (đất, nhà xưởng, máy móc, tài sản vô hình…)</li><li>$n$: số bộ phận được cộng lại</li></ul></div>
 <p>V<sub>i</sub>: giá trị bộ phận cấu thành thứ i (xác định theo các cách tiếp cận phù hợp); n: tổng số bộ phận.</p>` },
     { h: 'Bài tập mẫu: Dây chuyền nước uống đóng chai (lời giải)', html: `
 <p><b>Đề:</b> Công ty TNHH Nước uống ABC (TP.HCM) cần thẩm định giá toàn bộ dây chuyền sản xuất nước uống đóng chai để <b>quản trị</b>. Dây chuyền nhập khẩu Trung Quốc, đưa vào sử dụng 01/2020, công suất thiết kế 6.000 chai/giờ. Thời điểm thẩm định giá 11/2026. Chi phí các bộ phận (triệu đồng): RO 850; vận chuyển 100; lắp đặt, chạy thử 150; máy thổi chai 1.200; máy chiết rót 1.500; máy dán nhãn 450; máy màng co 550; băng tải 350; PLC 300; thiết kế, quản lý dự án 50. Tháng 05/2024 hư hỏng nặng đã sửa chữa, thay linh kiện. Tuổi đời kinh tế 15 năm. Công suất thực tế 5.000 chai/giờ; chi phí điện năng tăng thêm 100 tr/năm; tổn thất thu nhập ròng do nhu cầu giảm 80 tr/năm. Lợi nhuận nhà đầu tư 10%. Tỷ suất chiết khấu 12%.</p>

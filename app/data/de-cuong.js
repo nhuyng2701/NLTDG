@@ -1,13 +1,13 @@
 // Đề cương ôn tập – dùng chung cho tab "Đề cương" và bản in (de-cuong-in.html)
 window.DECUONG = `
-<header class="dc-head">
-  <p class="dc-kicker">Trường Đại học Kinh tế TP. Hồ Chí Minh (UEH)</p>
-  <h1>ĐỀ CƯƠNG ÔN TẬP<br>NGUYÊN LÝ THẨM ĐỊNH GIÁ</h1>
-  <p class="dc-sub">Tổng hợp từ slide bài giảng Bài 1–7, Luật Giá 2023, Chuẩn mực thẩm định giá Việt Nam (Thông tư 30, 31, 32/2024/TT-BTC), Thông tư 34/2024/TT-BTC, IVS 2025 và các bộ bài tập của môn học.</p>
+<header>
+  <h1>Đề cương ôn tập Nguyên lý thẩm định giá</h1>
+  <p class="dc-meta"><span>Cập nhật 14/12/2026</span>·<span>UEH</span>·<span>@nhuyng2701</span></p>
+  <p>Đề cương tổng hợp từ slide bài giảng Bài 1–7, Luật Giá 2023, Chuẩn mực thẩm định giá Việt Nam (Thông tư 30, 31, 32/2024/TT-BTC), Thông tư 34/2024/TT-BTC, IVS 2025, ghi chú trên lớp và các bộ bài tập của môn học. Mỗi công thức đều kèm phần <b>Trong đó</b> giải thích ký hiệu để áp dụng khi làm bài.</p>
 </header>
 
 <section>
-<h2>I. Thông tin chung</h2>
+<h2>1. Thông tin chung</h2>
 <table class="dc-info">
 <tr><th>Học phần</th><td>Nguyên lý thẩm định giá (Principles of Valuation)</td></tr>
 <tr><th>Nội dung</th><td>7 bài lý thuyết + Tiêu chuẩn thẩm định giá quốc tế IVS 2025</td></tr>
@@ -17,7 +17,7 @@ window.DECUONG = `
 </section>
 
 <section>
-<h2>II. Mục tiêu</h2>
+<h2>2. Mục tiêu</h2>
 <ol>
 <li>Hiểu khái niệm, vai trò của thẩm định giá; phân biệt <b>định giá</b> và <b>thẩm định giá</b>; nắm khung pháp lý hiện hành.</li>
 <li>Nắm hệ thống Chuẩn mực thẩm định giá Việt Nam và IVS 2025: cơ sở giá trị, giả thiết, đạo đức nghề nghiệp.</li>
@@ -27,7 +27,7 @@ window.DECUONG = `
 </section>
 
 <section>
-<h2>III. Căn cứ pháp lý và chuẩn mực</h2>
+<h2>3. Căn cứ pháp lý và chuẩn mực</h2>
 <table>
 <tr><th>Văn bản</th><th>Nội dung chính</th></tr>
 <tr><td>Luật Giá số 16/2023/QH15</td><td>Khái niệm định giá, thẩm định giá (Điều 4); doanh nghiệp, thẩm định viên, hồ sơ, chứng thư; quản lý nhà nước về thẩm định giá</td></tr>
@@ -40,7 +40,7 @@ window.DECUONG = `
 </section>
 
 <section>
-<h2>IV. Nội dung chi tiết</h2>
+<h2>4. Nội dung chi tiết</h2>
 
 <h3>Bài 1. Tổng quan thẩm định giá</h3>
 <ul>
@@ -50,7 +50,7 @@ window.DECUONG = `
 <li>Các quan điểm (ngộ nhận) về thẩm định giá: khách quan tuyệt đối, mô hình định lượng luôn chính xác, kết quả quan trọng hơn quá trình…</li>
 <li>Thẻ thẩm định viên về giá theo Thông tư 34/2024: các môn thi, hai lĩnh vực thẻ.</li>
 </ul>
-<p class="dc-focus"><b>Trọng tâm:</b> định nghĩa thẩm định giá và các yếu tố cấu thành; phân biệt định giá – thẩm định giá; vai trò của thẩm định giá.</p>
+<p><b>Trọng tâm:</b> định nghĩa thẩm định giá và các yếu tố cấu thành; phân biệt định giá – thẩm định giá; vai trò của thẩm định giá.</p>
 
 <h3>Bài 2. Cơ sở giá trị</h3>
 <ul>
@@ -61,7 +61,7 @@ window.DECUONG = `
 <li>Nguyên tắc <b>sử dụng tốt nhất và hiệu quả nhất</b>: khả thi về vật chất, hợp pháp, khả thi tài chính, cho giá trị cao nhất.</li>
 <li>Giả thiết và giả thiết đặc biệt; quy tắc đạo đức nghề nghiệp (độc lập, chính trực, khách quan, bảo mật, năng lực chuyên môn, tư cách nghề nghiệp).</li>
 </ul>
-<p class="dc-focus"><b>Trọng tâm:</b> định nghĩa giá trị thị trường; phân loại cơ sở giá trị; HABU; giả thiết đặc biệt.</p>
+<p><b>Trọng tâm:</b> định nghĩa giá trị thị trường; phân loại cơ sở giá trị; HABU; giả thiết đặc biệt.</p>
 
 <h3>Bài 3. Phạm vi công việc thẩm định giá</h3>
 <ol>
@@ -72,7 +72,7 @@ window.DECUONG = `
 <li>Xác định giá trị tài sản thẩm định giá.</li>
 <li>Lập báo cáo, chứng thư thẩm định giá; lưu hồ sơ.</li>
 </ol>
-<p class="dc-focus"><b>Trọng tâm:</b> thứ tự và nội dung 6 bước; nội dung chứng thư, báo cáo; khác biệt Thông tư 30 và IVS 101–102.</p>
+<p><b>Trọng tâm:</b> thứ tự và nội dung 6 bước; nội dung chứng thư, báo cáo; khác biệt Thông tư 30 và IVS 101–102.</p>
 
 <h3>Bài 4. Thu thập và phân tích thông tin</h3>
 <ul>
@@ -81,7 +81,7 @@ window.DECUONG = `
 <li>Cách thức: khảo sát hiện trường, phỏng vấn, thu thập văn bản; lưu bằng chứng.</li>
 <li>Đánh giá độ tin cậy, tính phù hợp; phân tích thông tin về thị trường, tài sản, cung – cầu.</li>
 </ul>
-<p class="dc-focus"><b>Trọng tâm:</b> nguồn thông tin được ưu tiên; tiêu chí đánh giá độ tin cậy; phân tích để chọn phương pháp.</p>
+<p><b>Trọng tâm:</b> nguồn thông tin được ưu tiên; tiêu chí đánh giá độ tin cậy; phân tích để chọn phương pháp.</p>
 
 <h3>Bài 5. Cách tiếp cận từ thị trường – phương pháp so sánh</h3>
 <ul>
@@ -93,8 +93,8 @@ window.DECUONG = `
 </ul>
 <div class="dc-formula">
 $$\\text{Tỷ lệ điều chỉnh} = \\dfrac{\\text{Tỷ lệ của TSTĐ}}{\\text{Tỷ lệ của TSSS}} - 1 \\qquad \\text{Mức giá chỉ dẫn} = P_{SS} + \\sum \\Delta_i$$
-</div>
-<p class="dc-focus"><b>Dạng bài:</b> điều chỉnh theo phòng/tiện ích; điều chỉnh tỷ lệ; quy đổi giá trả góp về trả ngay; chi phí hợp thức hóa; chênh lệch tầng chung cư; lô hàng máy móc.</p>
+</div><div class="legend"><b>Trong đó:</b><ul><li><b>Tỷ lệ của TSTĐ</b>, <b>tỷ lệ của TSSS</b>: mức giá tương quan của tài sản thẩm định giá và TSSS theo yếu tố đang xét (lấy một mốc = 100%). Ví dụ TSSS tốt hơn 5% → $\\tfrac{100\\%}{105\\%} - 1 = -4{,}76\\%$</li><li>$P_{SS}$: giá (đơn giá) TSSS sau điều chỉnh tuyệt đối (thanh toán, pháp lý)</li><li>$\\Delta_i$: mức điều chỉnh bằng tiền của yếu tố $i$ $= P_{SS} \\times$ tỷ lệ điều chỉnh; dấu + khi TSSS kém hơn, dấu − khi TSSS tốt hơn</li><li><b>Mức giá chỉ dẫn</b>: giá TSSS sau khi điều chỉnh hết các yếu tố; chọn TSSS có tổng $|\\Delta_i|$ nhỏ nhất để thống nhất mức giá</li></ul></div>
+<p><b>Dạng bài:</b> điều chỉnh theo phòng/tiện ích; điều chỉnh tỷ lệ; quy đổi giá trả góp về trả ngay; chi phí hợp thức hóa; chênh lệch tầng chung cư; lô hàng máy móc.</p>
 
 <h3>Bài 6. Cách tiếp cận từ chi phí</h3>
 <ul>
@@ -106,8 +106,8 @@ $$\\text{Tỷ lệ điều chỉnh} = \\dfrac{\\text{Tỷ lệ của TSTĐ}}{\\t
 <div class="dc-formula">
 $$V = \\text{Giá trị đất} + (\\text{Chi phí tái tạo/thay thế} - \\text{Hao mòn lũy kế})$$
 $$\\text{Tỷ lệ hao mòn} = \\dfrac{\\text{Tuổi đời hiệu quả}}{\\text{Tuổi đời kinh tế}} \\qquad H = \\dfrac{\\sum H_i \\, T_i}{\\sum T_i}$$
-</div>
-<p class="dc-focus"><b>Dạng bài:</b> tuổi đời – khấu hao; hao mòn theo kết cấu; tách giá đất từ giao dịch; hao mòn chức năng và ngoại biên vốn hóa theo PVA; dây chuyền thiết bị.</p>
+</div><div class="legend"><b>Trong đó:</b><ul><li>$V$: giá trị bất động sản; <b>Giá trị đất</b>: thường xác định bằng phương pháp so sánh</li><li><b>Chi phí tái tạo/thay thế</b>: chi phí xây mới công trình (diện tích sàn × đơn giá xây dựng mới), đã gồm lợi nhuận nhà đầu tư</li><li><b>Hao mòn lũy kế</b>: hao mòn vật lý + chức năng + ngoại biên = chi phí mới × tỷ lệ hao mòn</li><li><b>Tuổi đời hiệu quả</b>: số năm phản ánh tình trạng thực tế; <b>tuổi đời kinh tế</b>: tổng số năm tài sản mang lại hiệu quả</li><li>$H$: tỷ lệ hao mòn tổng hợp; $H_i$: hao mòn của kết cấu chính $i$ (móng, tường, sàn, mái…); $T_i$: tỷ trọng giá trị của kết cấu $i$. Chất lượng còn lại $= 1 - H$</li></ul></div>
+<p><b>Dạng bài:</b> tuổi đời – khấu hao; hao mòn theo kết cấu; tách giá đất từ giao dịch; hao mòn chức năng và ngoại biên vốn hóa theo PVA; dây chuyền thiết bị.</p>
 
 <h3>Bài 7. Cách tiếp cận từ thu nhập</h3>
 <ul>
@@ -119,8 +119,8 @@ $$\\text{Tỷ lệ hao mòn} = \\dfrac{\\text{Tuổi đời hiệu quả}}{\\tex
 <div class="dc-formula">
 $$V = \\dfrac{NOI}{R} \\qquad V = \\sum_{t=1}^{n} \\dfrac{CF_t}{(1+r)^t} + \\dfrac{V_n}{(1+r)^n} \\qquad PVA = \\dfrac{1-(1+r)^{-n}}{r}$$
 $$K_e = R_f + \\beta (R_m - R_f) \\qquad WACC = w_e K_e + w_d K_d (1 - t)$$
-</div>
-<p class="dc-focus"><b>Dạng bài:</b> giá trị thời gian của tiền; vốn hóa; đầu tư dải; DCF cho thuê nhiều giai đoạn; WACC.</p>
+</div><div class="legend"><b>Trong đó:</b><ul><li>$V$: giá trị tài sản; $NOI$: thu nhập hoạt động thuần một năm; $R$: tỷ suất vốn hóa</li><li>$CF_t$: dòng tiền thuần năm $t$; $V_n$: giá trị thu hồi cuối năm $n$; $n$: số năm dự báo; $r$: tỷ suất chiết khấu</li><li>$PVA$: hệ số hiện giá của dòng tiền đều $n$ năm (nhân với khoản tiền đều mỗi năm)</li><li>$K_e$: chi phí vốn chủ sở hữu (CAPM); $R_f$: lãi suất phi rủi ro; $R_m$: tỷ suất sinh lời thị trường; $\\beta$: hệ số rủi ro hệ thống</li><li>$w_e$, $w_d$: tỷ trọng vốn chủ sở hữu và nợ vay trong tổng vốn; $K_d$: lãi suất vay trước thuế; $t$: thuế suất TNDN</li></ul></div>
+<p><b>Dạng bài:</b> giá trị thời gian của tiền; vốn hóa; đầu tư dải; DCF cho thuê nhiều giai đoạn; WACC.</p>
 
 <h3>Phụ lục. Tiêu chuẩn thẩm định giá quốc tế IVS 2025</h3>
 <ul>
@@ -131,7 +131,7 @@ $$K_e = R_f + \\beta (R_m - R_f) \\qquad WACC = w_e K_e + w_d K_d (1 - t)$$
 </section>
 
 <section>
-<h2>V. Kế hoạch ôn tập gợi ý</h2>
+<h2>5. Kế hoạch ôn tập gợi ý</h2>
 <table>
 <tr><th>Buổi</th><th>Nội dung</th><th>Tự kiểm tra</th></tr>
 <tr><td>1</td><td>Bài 1–2, IVS 2025</td><td>Trắc nghiệm chương 1, 2, 8</td></tr>
@@ -144,9 +144,9 @@ $$K_e = R_f + \\beta (R_m - R_f) \\qquad WACC = w_e K_e + w_d K_d (1 - t)$$
 </section>
 
 <section class="dc-notes">
-<h2>VI. Ghi chú bài giảng</h2>
-<p class="dc-sub" style="text-align:left;margin:0 0 6px">Tổng hợp ghi chép trên lớp theo slide, Luật Giá 2023, IVS và Thông tư 30/31/32/2024.</p>
-<h3>1. TỔNG QUAN THẨM ĐỊNH GIÁ</h3>
+<h2>6. Ghi chú bài giảng</h2>
+<p class="dc-lead">Tổng hợp ghi chép trên lớp theo slide, Luật Giá 2023, IVS và Thông tư 30/31/32/2024.</p>
+<h3>Phần 1. Tổng quan thẩm định giá</h3>
 <p>(Căn cứ Luật Giá 2023, IVS 2024, Chuẩn mực TĐG Việt Nam 2024, Thông tư 30/31/32)</p>
 <h4>1.1. Vì sao phải thẩm định giá?</h4>
 <ul>
@@ -316,7 +316,7 @@ $$K_e = R_f + \\beta (R_m - R_f) \\qquad WACC = w_e K_e + w_d K_d (1 - t)$$
 </li><li>QĐ5: Muốn kiếm tiền từ việc thẩm định giá, bạn cần xây dựng thương hiệu và uy tín nghề nghiệp.
 </li><li><b>QĐ6:</b> Điều quan trọng là kết quả (giá trị) chứ không phải quá trình.
 </li></ul>
-<h3>2. TIÊU CHUẨN IVS, CHUẨN MỰC TĐG VN, MỤC ĐÍCH &amp; CƠ SỞ GIÁ TRỊ</h3>
+<h3>Phần 2. Tiêu chuẩn IVS, chuẩn mực TĐG Việt Nam, mục đích và cơ sở giá trị</h3>
 <h4>2.1. International Valuation Standards (IVS)</h4>
 <ul>
 <li><b>Tiêu chuẩn chung (General Standards – IVS 100–106):</b>
@@ -439,7 +439,7 @@ $$K_e = R_f + \\beta (R_m - R_f) \\qquad WACC = w_e K_e + w_d K_d (1 - t)$$
 </li><li>Bảo mật thông tin.
 </li><li>Hành vi chuyên nghiệp.
 </li></ul>
-<h3>3. PHẠM VI CÔNG VIỆC THẨM ĐỊNH GIÁ</h3>
+<h3>Phần 3. Phạm vi công việc thẩm định giá</h3>
 <h4>3.1. Khái niệm phạm vi công việc thẩm định giá</h4>
 <ul>
 <li>Là nội dung công việc xuyên suốt mà thẩm định viên phải tiến hành và chịu trách nhiệm.
@@ -583,7 +583,7 @@ $$K_e = R_f + \\beta (R_m - R_f) \\qquad WACC = w_e K_e + w_d K_d (1 - t)$$
 </li><li>IVS: có bộ phận rà soát lại quy trình thẩm định viên thực hiện, soát lại giá trị TĐG (liên quan mục 30).
 </li></ul>
 </li></ul>
-<h3>4. THU THẬP VÀ PHÂN TÍCH THÔNG TIN</h3>
+<h3>Phần 4. Thu thập và phân tích thông tin</h3>
 <h4>4.1. Thu thập thông tin – Nhóm nội dung chính</h4>
 <ul>
 <li><b>Đặc điểm pháp lý tài sản TĐG:</b>
@@ -660,7 +660,7 @@ $$K_e = R_f + \\beta (R_m - R_f) \\qquad WACC = w_e K_e + w_d K_d (1 - t)$$
 </li></ul>
 <h4>4.6. Phân tích thông tin</h4>
 <p>a) Thông tin cơ bản về tổ chức, cá nhân yêu cầu TĐG; căn cứ pháp lý để TĐG; thời điểm TĐG.b) Thông tin về đặc điểm pháp lý, kinh tế – kỹ thuật của tài sản TĐG.c) Thông tin về thị trường của tài sản TĐG.d) Phân tích việc sử dụng tài sản tốt nhất và hiệu quả nhất (HABU) – đặc biệt với bđsản.e) Phân tích thông tin về các nội dung khác liên quan phù hợp với mục đích TĐG.</p>
-<h3>5. CÁCH TIẾP CẬN TỪ THỊ TRƯỜNG VÀ CÁC PHƯƠNG PHÁP</h3>
+<h3>Phần 5. Cách tiếp cận từ thị trường và các phương pháp</h3>
 <h4>5.1. Khái niệm</h4>
 <ul>
 <li><b>Cách tiếp cận từ thị trường:</b>
@@ -816,7 +816,7 @@ $$K_e = R_f + \\beta (R_m - R_f) \\qquad WACC = w_e K_e + w_d K_d (1 - t)$$
 </li><li><b>Lưu ý:</b> Không lấy trung bình đơn giản của các mức giá chỉ dẫn.
 </li></ul>
 </li></ul>
-<h3>6. CÁCH TIẾP CẬN TỪ CHI PHÍ</h3>
+<h3>Phần 6. Cách tiếp cận từ chi phí</h3>
 <h4>6.1. Khái niệm</h4>
 <ul>
 <li><b>Cách tiếp cận từ chi phí:</b>
@@ -917,7 +917,7 @@ $$K_e = R_f + \\beta (R_m - R_f) \\qquad WACC = w_e K_e + w_d K_d (1 - t)$$
 </li><li>Tỷ lệ hao mòn vật lý tổng hợp H có thể xác định bằng:
 </li></ul>
 </li></ul>
-<div class="dc-formula">$$H = \\dfrac{\\sum_{i=1}^{n} H_i \\times T_i}{\\sum_{i=1}^{n} T_i}$$ <span style="font-size:.9em">(H<sub>i</sub>: hao mòn kết cấu i; T<sub>i</sub>: tỷ trọng kết cấu i trong tổng giá trị công trình)</span></div>
+<div class="dc-formula">$$H = \\dfrac{\\sum_{i=1}^{n} H_i \\times T_i}{\\sum_{i=1}^{n} T_i}$$</div><div class="legend"><b>Trong đó:</b><ul><li>$H$: tỷ lệ hao mòn tổng hợp của công trình</li><li>$H_i$: tỷ lệ hao mòn của kết cấu chính thứ $i$</li><li>$T_i$: tỷ trọng giá trị của kết cấu $i$ trong tổng giá trị công trình</li><li>$n$: số kết cấu chính</li></ul></div>
 <ul>
 <li><b>Hao mòn chức năng:</b>
 <ul>
@@ -938,7 +938,7 @@ $$K_e = R_f + \\beta (R_m - R_f) \\qquad WACC = w_e K_e + w_d K_d (1 - t)$$
 </li></ul>
 </li></ul>
 </li></ul>
-<h3>7. ĐẠO ĐỨC THẨM ĐỊNH GIÁ (TỔNG HỢP)</h3>
+<h3>Phần 7. Đạo đức thẩm định giá (tổng hợp)</h3>
 <ul>
 <li>Chính trực.
 </li><li>Độc lập.
@@ -951,7 +951,7 @@ $$K_e = R_f + \\beta (R_m - R_f) \\qquad WACC = w_e K_e + w_d K_d (1 - t)$$
 </section>
 
 <section>
-<h2>VII. Tài liệu</h2>
+<h2>7. Tài liệu</h2>
 <ol>
 <li>Slide bài giảng Nguyên lý thẩm định giá, Bài 1–7 (UEH).</li>
 <li>Luật Giá 2023; Thông tư 30, 31, 32, 34/2024/TT-BTC.</li>

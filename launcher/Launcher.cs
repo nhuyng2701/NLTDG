@@ -14,14 +14,14 @@ using System.Windows.Forms;
 [assembly: AssemblyProduct("NLTDG")]
 [assembly: AssemblyCompany("@nhuyng2701")]
 [assembly: AssemblyCopyright("© @nhuyng2701")]
-[assembly: AssemblyVersion("1.1.1.0")]
-[assembly: AssemblyFileVersion("1.1.1.0")]
+[assembly: AssemblyVersion("1.1.2.0")]
+[assembly: AssemblyFileVersion("1.1.2.0")]
 
 namespace NLTDG
 {
     static class Program
     {
-        public const string Version = "1.1.1";
+        public const string Version = "1.1.2";
         public static string AppDir, DataDir, FilesDir, ProfileDir;
         public static int Port;
         static HttpListener listener;
