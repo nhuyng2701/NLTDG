@@ -28,3 +28,4 @@
 - [x] v1.1 (13/12/2026): thêm 14 bài tình huống từ 3 bộ bài tập mới (PP so sánh; Cách tiếp cận chi phí; Tiếp cận thị trường – chi phí – thu nhập), lời giải tự tính lại (sửa một số chỗ sai trong file Excel tham khảo); thêm tab Đề cương + PDF để in; thêm Ghi chú bài giảng và 3 PDF bài tập vào Tài liệu
 - [x] v1.1.1: ghép toàn bộ Note.docx (ghi chú bài giảng) vào Đề cương, mục VI; PDF đề cương in lại (22 trang)
 - [x] v1.1.2: thêm phần 'Trong đó' giải thích ký hiệu cho mọi công thức (Bài 5, 6, 7 và đề cương); đề cương đổi sang kiểu văn bản tối giản theo mẫu người dùng gửi
+- [x] v1.1.3: thêm phần 'Trong đó' giải thích ký hiệu cho lời giải của 21 bài tình huống và 15 dạng bài sinh ngẫu nhiên (app/data/legends-baitap.js)

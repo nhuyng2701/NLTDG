@@ -14,14 +14,14 @@ using Microsoft.Win32;
 [assembly: AssemblyProduct("NLTDG")]
 [assembly: AssemblyCompany("@nhuyng2701")]
 [assembly: AssemblyCopyright("© @nhuyng2701")]
-[assembly: AssemblyVersion("1.1.2.0")]
-[assembly: AssemblyFileVersion("1.1.2.0")]
+[assembly: AssemblyVersion("1.1.3.0")]
+[assembly: AssemblyFileVersion("1.1.3.0")]
 
 namespace NLTDGSetup
 {
     static class Setup
     {
-        const string Version = "1.1.2";
+        const string Version = "1.1.3";
         const string AppName = "Nguyên lý Thẩm định giá";
         const string RegKey = @"Software\Microsoft\Windows\CurrentVersion\Uninstall\NLTDG";
         static readonly string InstallDir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Programs", "NLTDG");

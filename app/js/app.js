@@ -1,6 +1,6 @@
 // Ứng dụng ôn tập Nguyên lý Thẩm định giá – điều hướng và các màn hình
 (function () {
-  const APP_VERSION = '1.1.2';
+  const APP_VERSION = '1.1.3';
   const $ = (s, el = document) => el.querySelector(s);
   const esc = MD.esc;
   const view = $('#view');
@@ -300,9 +300,9 @@
     if (regen) d.querySelector('[data-a=new]').onclick = () => d.replaceWith(regen());
     return d;
   }
-  function caseCard(q) { return workCard(q.id === 'case-daychuyen' ? 'Bài tập CTC từ chi phí – Dây chuyền nước uống' : (q.title || 'Bài tình huống'), q.src, q.q, q.parts, q.exp, q.id); }
+  function caseCard(q) { return workCard(q.id === 'case-daychuyen' ? 'Bài tập CTC từ chi phí – Dây chuyền nước uống' : (q.title || 'Bài tình huống'), q.src, q.q, q.parts, q.exp + legendHtml(q.id), q.id); }
   function genCard(g) {
-    const make = () => { const x = g.make(); return workCard(g.title, 'Số liệu ngẫu nhiên', esc(x.q), [{ q: 'Kết quả', ans: x.ans, tol: x.tol, unit: x.unit }], x.exp, g.id + '-' + Math.random().toString(36).slice(2, 7), make); };
+    const make = () => { const x = g.make(); return workCard(g.title, 'Số liệu ngẫu nhiên', esc(x.q), [{ q: 'Kết quả', ans: x.ans, tol: x.tol, unit: x.unit }], x.exp + legendHtml(g.id), g.id + '-' + Math.random().toString(36).slice(2, 7), make); };
     return make();
   }
 
